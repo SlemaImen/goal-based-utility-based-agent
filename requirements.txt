@@ -1,0 +1,3 @@
+smolagents[toolkit,openai]
+google-search-results
+python-dotenv
